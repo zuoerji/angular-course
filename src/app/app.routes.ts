@@ -107,5 +107,20 @@ export const routes: Routes = [
     title: '进阶API',
     loadComponent: () => import('./demo/15-demo/15-demo').then((m) => m.Demo15),
   },
+  {
+    path: 'demo16',
+    title: '组件封装',
+    loadComponent: () => import('./demo/16-demo/16-demo').then((m) => m.Demo16),
+  },
+  {
+    path: 'demo17',
+    title: '契约设计',
+    loadComponent: () => import('./demo/17-demo/17-demo').then((m) => m.Demo17),
+  },
+  {
+    path: 'demo18',
+    title: '内容投影进阶',
+    loadComponent: () => import('./demo/18-demo/18-demo').then((m) => m.Demo18),
+  },
   { path: '**', redirectTo: '' },
 ];

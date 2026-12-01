@@ -1,0 +1,27 @@
+
+<h1>投影</h1>
+<div class="demo-box">
+    <div class="card">
+        <div class="form-row">
+            <z-panel class="proj">
+                <b zlHead>投影进来的标题</b>
+                <p>这段正文是父组件写好的，管子只负责放位置。</p>
+            </z-panel>
+        </div>
+        <div class="form-row">
+            <z-panel class="tpl" [rowTpl]="tpl() ?? null" [rows]="names()" />
+        </div>
+        <button (click)="add()">添加一项</button>
+        <button (click)="clear()">清空</button>
+        <ng-template #rowTpl let-rows>
+            <ul class="list">
+                @for (name of rows; track name) {
+                    <li>{{ name }}</li>
+                } @empty {
+                    <li>（空）</li>
+                }
+            </ul>
+        </ng-template>
+
+    </div>
+</div>

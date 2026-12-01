@@ -1,0 +1,14 @@
+
+<h1>受控</h1>
+<div class="demo-box">
+    <div class="card">
+        <div class="form-row">
+           <span> 非受控 </span>
+            <z-counter-free></z-counter-free>
+        </div>
+        <div class="form-row">
+            <span> 受控 </span>
+            <z-counter-bound [value]="parent()" (addRequest)="add()"></z-counter-bound>
+        </div>
+    </div>
+</div>

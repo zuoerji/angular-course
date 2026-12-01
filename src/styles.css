@@ -50,7 +50,6 @@ pre {
 .sidebar {
   background: var(--panel);
   border-right: 1px solid var(--border);
-  padding: 18px 14px;
 }
 .sidebar .sidebar-content {
   height: 100vh;
@@ -66,6 +65,27 @@ pre {
   color: var(--muted);
   font-size: 12px;
   margin-bottom: 16px;
+}
+
+.sidebar .sidebar-item {
+  height: 100vh;
+  overflow: auto;
+  padding: 0 14px 20px 14px;
+  box-sizing: border-box;
+}
+
+.sidebar .sidebar-item> h1 {
+  position: sticky;
+  top: 0;
+  background-color: white;
+  height: 40px;
+  line-height: 40px;
+}
+
+.sidebar .sidebar-item .group-title {
+  position: sticky;
+  top: 40px;
+  background-color: white;
 }
 
 .sidebar a {
@@ -95,8 +115,14 @@ pre {
 }
 
 .main {
+ overflow: auto;
+
+}
+.main-item {
   padding: 26px 30px 60px;
   max-width: 1060px;
+  height: 100vh;
+  box-sizing: border-box;
 }
 
 .page-title {

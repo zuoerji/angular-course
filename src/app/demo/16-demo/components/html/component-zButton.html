@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+</head>
+<body>
+    <h1>组件封装</h1>
+    <div class="demo-box">
+        <div class="card">
+            <button matButton="filled" (click)="onClick()">按钮</button>
+            <button matButton="outlined">按钮</button>
+        </div>
+        <div class="card">
+            <naive-button dataTest="out-button" disabled> 浅包装按钮 </naive-button>
+            <br>
+            <z-button
+                dataTest="deep-button"
+                [disabled]="disabled()"
+                (pressed)="onClick()"
+                [loading]="loading()"
+            > 透传按钮 </z-button>
+            <button (click)="disabled.update(n => !n)"> {{ disabled() ? '解禁':'禁用' }}</button>
+            <button (click)="loading.update(n => !n)">{{ loading() ? '非加载':'加载' }}</button>
+        </div>
+
+    </div>
+
+</body>
+</html>

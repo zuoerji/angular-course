@@ -1,0 +1,29 @@
+
+<h1>受控</h1>
+<div class="demo-box">
+    <div class="card">
+        <div class="form-row">
+            <div class="cols">
+                <div class="col">
+                    <div class="cap">父列表 · 完整 Task（标题 / 建立人  / 急缓）</div>
+                    <ul class="task-list">
+                        @for (t of tasks(); track t.id) {
+                            <li class="task-row">
+                                <span class="t-title">{{ t.title }}</span>
+                                @if (t.urgent) { <span class="t-urgent">急</span> }
+                            </li>
+                        }
+                    </ul>
+                    <div class="actions">
+                        <button (click)="addFull()">父添加完整任务</button>
+                        <button (click)="renameLast()">父改最后一项</button>
+                    </div>
+                </div>
+                <div class="col">
+                    <z-list [items]="chips()" (addIntent)="onAddChild($event)" />
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>

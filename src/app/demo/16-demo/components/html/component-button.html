@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+</head>
+<body>
+    <h1>组件封装</h1>
+    <div class="demo-box">
+        <button matButton="filled">按钮</button>
+        <button matButton="outlined">按钮</button>
+        <button matFab>
+            <mat-icon>delete</mat-icon>
+        </button>
+        <button matFab disabled>
+            <mat-icon>favorite</mat-icon>
+        </button>
+        <button matFab extended>
+            <mat-icon>favorite</mat-icon>
+            Basic
+        </button>
+        <mat-button-toggle-group #myToggle name="fontStyle" (change)="toggleHandle($event)" aria-label="Font Style">
+            <mat-button-toggle value="bold">Bold</mat-button-toggle>
+            <mat-button-toggle value="italic">Italic</mat-button-toggle>
+            <mat-button-toggle value="underline">Underline</mat-button-toggle>
+        </mat-button-toggle-group>
+
+        <button (click)="onClick()">点击改变 toggle</button>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+</head>
+<body>
+    <h1>组件封装</h1>
+    <div class="demo-box">
+        <div class="card">
+            <z-field [value]="text()" (valueChange)="text.set($event)" label="搜索关键词">
+                <z-field-action>子部件清空</z-field-action>
+                <z-field-action>另一个子部件</z-field-action>
+            </z-field>
+            <div> {{text()}} </div>
+        </div>
+        <button (click)="text.set('1212')">外部修改</button>
+
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+</head>
+<body>
+    <h1>组件封装</h1>
+    <div class="demo-box">
+        <div class="card">
+            <h3>设置</h3>
+            <div class="form-row">
+                @for (item of stories; track item.name) {
+                    <button (click)="onClick(item)"> {{ item.name }} </button>
+                }
+            </div>
+        </div>
+        <div class="card">
+            <z-button
+                [appearance]="current().appearance"
+                [disabled]="current().disabled"
+                [loading]="current().loading"
+                [ariaLabel]="current().ariaLabel"
+                (pressed)="bump()"
+            >{{ current().label }}</z-button>
+        </div>
+        <div class="card">
+            {{ argsText() | json}}
+        </div>
+    </div>
+
+</body>
+</html>
