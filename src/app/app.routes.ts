@@ -122,5 +122,10 @@ export const routes: Routes = [
     title: '内容投影进阶',
     loadComponent: () => import('./demo/18-demo/18-demo').then((m) => m.Demo18),
   },
+  {
+    path: 'demo19',
+    title: 'OnPush更新检测',
+    loadComponent: () => import('./demo/19-demo/19-demo').then((m) => m.Demo19),
+  },
   { path: '**', redirectTo: '' },
 ];

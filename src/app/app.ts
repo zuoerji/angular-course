@@ -33,7 +33,9 @@ import { RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
             <div class="group-title">第 3 章 </div>
             <a routerLink="/demo16/" routerLinkActive="active">组件封装</a>
             <a routerLink="/demo17/" routerLinkActive="active">契约设计</a>
-          <a routerLink="/demo18/" routerLinkActive="active">内容投影进阶</a>
+            <a routerLink="/demo18/" routerLinkActive="active">内容投影进阶</a>
+            <div class="group-title">第 3 章 </div>
+            <a routerLink="/demo19/" routerLinkActive="active">OnPush 更新检测</a>
         </div>
       </nav>
       <main class="main">

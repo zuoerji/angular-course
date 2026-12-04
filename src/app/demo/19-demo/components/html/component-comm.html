@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+</head>
+<body>
+    <h1>底层原理</h1>
+    <div class="demo-box">
+        <div class="card">
+            <div class="form-row">
+                <button (click)="write('s1')">改 s1（只有 A 读）</button>
+                <button (click)="write('s2')">改 s2（只有 B 读）</button>
+                <button (click)="write('s3')">改 s3（没人读）</button>
+            </div>
+            <div class="meter">
+                <div class="box"><div class="k">A 执行（OnPush 读 s1）</div><div class="v">{{ runs().A }}</div></div>
+                <div class="box"><div class="k">B 执行（OnPush 读 s2）</div><div class="v">{{ runs().B }}</div></div>
+                <div class="box"><div class="k">C 执行（Eager 不读）</div><div class="v">{{ runs().C }}</div></div>
+                <div class="box"><div class="k">本次执行视图</div><div class="v">{{ last() }}</div></div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
